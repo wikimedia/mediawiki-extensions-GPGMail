@@ -1,0 +1,12 @@
+{
+	"@metadata": {
+		"authors": [
+			"Tauqeerkhansurani"
+		]
+	},
+	"gpgmail-desc": "GPG نال ای میل خفیہ کرو",
+	"gpgmail-pref-enable": "GPG نال ای میل خفیہ کرو",
+	"gpgmail-pref-key": "GPG عوامی چابی",
+	"gpgmail-pref-key-help": "عوامی چابی گھنݨ وچ مدد کیتے [https://help.ubuntu.com/community/GnuPrivacyGuardHowto Ubuntu دا ہاؤ ٹو صفحہ] ݙیکھو۔",
+	"gpgmail-encrypt-error": "ای میل خفیہ کریندے ویلے نقص تھیا۔"
+}
